@@ -5,11 +5,11 @@
 
 <p align="center">
 <!-- optbot:gifs -->
+<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-guitar.gif" height="110" alt="guitar" title="guitar">
+<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-golf-putt.gif" height="110" alt="golf-putt" title="golf-putt">
 <img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-chart.gif" height="110" alt="chart" title="chart">
-<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-chef.gif" height="110" alt="chef" title="chef">
-<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-trophy.gif" height="110" alt="trophy" title="trophy">
-<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-music.gif" height="110" alt="music" title="music">
-<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-detective.gif" height="110" alt="detective" title="detective">
+<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-gym.gif" height="110" alt="gym" title="gym">
+<img src="https://raw.githubusercontent.com/OptBot-AI/.github/main/assets/tight/optbot-launch.gif" height="110" alt="launch" title="launch">
 <!-- /optbot:gifs -->
 </p>
 <p align="center"><sub>Fresh OPTBOT robots every morning.</sub></p>
